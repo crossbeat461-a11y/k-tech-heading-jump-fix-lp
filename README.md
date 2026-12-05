@@ -49,5 +49,5 @@ npx vercel --prod
 
 - Community plugins: https://obsidian.md/plugins?id=k-tech-heading-jump-fix
 - Plugin repo: https://github.com/crossbeat461-a11y/k-tech-heading-jump-fix
-- K-Tech Studio: https://k-tech-lab.vercel.app/
+- K-Tech Lab: https://k-techlab.com/
 - Buy Me a Coffee: https://buymeacoffee.com/k_tech_studio
